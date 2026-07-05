@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35527.113 d17.12
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Microservice.Usuarios", "Microservice.Usuarios\Microservice.Usuarios.csproj", "{750CC0AD-EDFA-4BFA-81D2-F3FA70CE89F8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Microservice.WorkItems", "Microservice.WorkItems\Microservice.WorkItems.csproj", "{476156E3-CABA-47FC-9986-6EF56C071E8F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{750CC0AD-EDFA-4BFA-81D2-F3FA70CE89F8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{750CC0AD-EDFA-4BFA-81D2-F3FA70CE89F8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{750CC0AD-EDFA-4BFA-81D2-F3FA70CE89F8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{750CC0AD-EDFA-4BFA-81D2-F3FA70CE89F8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{476156E3-CABA-47FC-9986-6EF56C071E8F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{476156E3-CABA-47FC-9986-6EF56C071E8F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{476156E3-CABA-47FC-9986-6EF56C071E8F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{476156E3-CABA-47FC-9986-6EF56C071E8F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
